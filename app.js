@@ -116,6 +116,16 @@
 
   const daten = window.WUNSCHLISTE;
 
+  // Farbe der Seite (Einstellung „farbe“ der Liste). Weil app.js in einem Rutsch durchläuft,
+  // zeigt der Browser die Seite erst danach, also gleich in der richtigen Farbe.
+  const FARBEN = { blau: "#2b3fd1", rosa: "#c2255c" };
+  const farbe = daten && daten.einstellungen && FARBEN[daten.einstellungen.farbe] ? daten.einstellungen.farbe : "blau";
+  if (farbe === "blau") delete document.documentElement.dataset.farbe;
+  else document.documentElement.dataset.farbe = farbe;
+  const themaFarbe = document.querySelector('meta[name="theme-color"]');
+  if (themaFarbe) themaFarbe.content = FARBEN[farbe];
+  document.documentElement.classList.remove("wl-laedt");
+
   if (!daten || !Array.isArray(daten.wuensche)) {
     $("anzahl").hidden = true;
     if (window.WL_LADEFEHLER) {

@@ -674,6 +674,17 @@
     return "/repos/" + encodeURIComponent(KONFIG.besitzer) + "/" + encodeURIComponent(KONFIG.repo);
   }
 
+  // Die Admin-Seite nimmt die Farbe der gerade bearbeiteten Liste an (wie die öffentliche Seite).
+  const FARBEN = { blau: "#2b3fd1", rosa: "#c2255c" };
+  function setzeSeitenfarbe() {
+    const e = daten && daten.einstellungen;
+    const farbe = e && FARBEN[e.farbe] ? e.farbe : "blau";
+    if (farbe === "blau") delete document.documentElement.dataset.farbe;
+    else document.documentElement.dataset.farbe = farbe;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = FARBEN[farbe];
+  }
+
   async function ladeDaten() {
     const datei = aktuelleDatei();
     const antwort = await gh(inhaltPfad(datei) + "?ref=" + encodeURIComponent(KONFIG.branch));
@@ -691,6 +702,7 @@
       text = base64ZuUtf8(blob.content || "");
     }
     daten = normalisiere(leseDatei(text, datei));
+    setzeSeitenfarbe();
     dateiKopf = kopfAus(text);
     dateiSha = antwort.sha;
     zuletztGeschrieben = text;
@@ -1413,6 +1425,7 @@
   function leseEinstellungenFormular() {
     return {
       name: $("e-name").value,
+      farbe: $("e-farbe").value,
       titel: $("e-titel").value,
       einleitung: $("e-einleitung").value,
       amazonWunschliste: $("e-amazon").value,
@@ -1428,6 +1441,7 @@
   function fuelleEinstellungen() {
     const e = daten.einstellungen;
     $("e-name").value = e.name || "";
+    $("e-farbe").value = FARBEN[e.farbe] ? e.farbe : "blau";
     $("e-titel").value = e.titel || "";
     $("e-einleitung").value = e.einleitung || "";
     $("e-amazon").value = e.amazonWunschliste || "";
@@ -1470,6 +1484,7 @@
 
     const alle = {
       name: $("e-name").value.trim(),
+      farbe: $("e-farbe").value,
       titel: $("e-titel").value.trim(),
       einleitung: $("e-einleitung").value.trim(),
       amazonWunschliste: amazon,
@@ -1494,6 +1509,7 @@
       await aendere((d) => {
         d.einstellungen = Object.assign({}, d.einstellungen, neu);
       }, "Einstellungen der Wunschliste geändert");
+      setzeSeitenfarbe();
       fuelleEinstellungen();
       const eintrag = listen.find((l) => l.id === listeId);
       if (eintrag) eintrag.name = listenName(daten.einstellungen, listeId);
@@ -1841,6 +1857,7 @@
     einstellungenStart = null;
     zurueckNachLogin = null;
     editorSitzung++;
+    setzeSeitenfarbe();
     zeige("login");
     if (mitHinweis) toast("Abgemeldet. Der Schlüssel wurde von diesem Gerät entfernt.");
   }

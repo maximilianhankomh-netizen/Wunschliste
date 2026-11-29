@@ -23,6 +23,11 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#2b3fd1">
   <link rel="stylesheet" href="style.css">
+  <!-- Seite verbergen, bis app.js Farbe und Inhalte gesetzt hat (spätestens nach 4 Sekunden wieder zeigen). -->
+  <script>
+    document.documentElement.classList.add("wl-laedt");
+    setTimeout(function () { document.documentElement.classList.remove("wl-laedt"); }, 4000);
+  </script>
 </head>
 <body>
   <div class="seite">

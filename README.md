@@ -111,7 +111,8 @@ Deine bisherige Liste und ihr Link bleiben unverändert.
 
 1. Admin-Seite öffnen und auf **„+ Neue Liste“** tippen.
 2. Namen eingeben, z. B. *Lena*, und **„Liste anlegen“**. Die Liste heißt dann „Lenas Wunschliste“.
-3. Unten bei **„Einstellungen der Seite“** ihren Amazon-Wunschlisten-Link eintragen.
+3. Unten bei **„Einstellungen der Seite“** ihren Amazon-Wunschlisten-Link eintragen. Dort lässt sich
+   auch die **Farbe der Seite** wählen (Blau oder Rosa).
 4. Oben bei **„Link zum Verschicken“** auf **Kopieren** tippen. Das ist ihr Link, z. B.
    https://maximilianhankomh-netizen.github.io/Wunschliste/?liste=lena
 
