@@ -33,6 +33,7 @@ window.WUNSCHLISTE = {
     "groessen": {},
     "fusszeile": "",
     "name": "Sarah",
+    "farbe": "rosa",
   },
   "wuensche": [
     {
