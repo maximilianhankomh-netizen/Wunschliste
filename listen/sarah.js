@@ -29,7 +29,7 @@ window.WUNSCHLISTE = {
   "einstellungen": {
     "titel": "Sarahs Wunschliste",
     "einleitung": "Schön, dass du vorbeischaust! Hier steht alles, worüber ich mich gerade freuen würde. Die Preise sind ungefähre Richtwerte. Wenn du unsicher bist, frag mich einfach.",
-    "amazonWunschliste": "",
+    "amazonWunschliste": "https://www.amazon.de/hz/wishlist/ls/1MOHA13C56Y7B?ref_=wl_share",
     "groessen": {},
     "fusszeile": "",
     "name": "Sarah",
