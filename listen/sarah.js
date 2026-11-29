@@ -36,6 +36,18 @@ window.WUNSCHLISTE = {
   },
   "wuensche": [
     {
+      "id": "ninety-9-gutschein",
+      "titel": "Ninety-9 Gutschein",
+      "prioritaet": 1,
+      "bild": "https://ninety-9.de/cdn/shop/files/Gift_Card_2026.png?v=1776343144&width=1800",
+      "links": [
+        {
+          "name": "Ninety-9.de",
+          "url": "https://ninety-9.de/de/products/ninety-9-gift-cards",
+        },
+      ],
+    },
+    {
       "id": "bettwaesche-2",
       "titel": "Bettwäsche",
       "beschreibung": "B 240 x L 220 cm\n\nB 40 x L 80 cm",
