@@ -36,6 +36,20 @@ window.WUNSCHLISTE = {
   },
   "wuensche": [
     {
+      "id": "ghd-chronos-curve-grand-tong-lockenstab-in-grand-pink",
+      "titel": "ghd chronos curve grand tong Lockenstab in Grand Pink",
+      "prioritaet": 2,
+      "preis": 211.65,
+      "bild": "https://www.hagel-shop.de/cdn/shop/files/12143506_2_swatch.jpg?v=1787837392&width=1946",
+      "links": [
+        {
+          "name": "Hagel",
+          "url": "https://www.hagel-shop.de/products/ghd-chronos-curve-grand-tong-lockenstab-in-grand-pink",
+        },
+      ],
+      "hinweis": "für Rabattcode bei Max melden, wird bedeutend günstiger",
+    },
+    {
       "id": "klassische-leopardenmuster-personalisierte-leder-alle-neue-kindle-huelle",
       "titel": "Klassische Leopardenmuster Personalisierte Leder Alle neue Kindle Hülle",
       "prioritaet": 1,
