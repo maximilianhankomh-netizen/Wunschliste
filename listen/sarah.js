@@ -39,7 +39,7 @@ window.WUNSCHLISTE = {
       "id": "wimpernzange",
       "titel": "Wimpernzange",
       "beschreibung": "pro curl Wimpernzange tweezerman",
-      "prioritaet": 2,
+      "prioritaet": 1,
       "preis": 26,
       "bild": "https://media.sephora.eu/content/dam/gdam/europe/digital/massivpimupload/T/TWEEZERMAN/265461/91533-media_swatch.jpg",
       "links": [
