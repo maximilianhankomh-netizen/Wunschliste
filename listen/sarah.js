@@ -36,6 +36,18 @@ window.WUNSCHLISTE = {
   },
   "wuensche": [
     {
+      "id": "gutschein-sephora",
+      "titel": "Gutschein Sephora",
+      "prioritaet": 1,
+      "bild": "https://www.sephora.de/on/demandware.static/-/Library-Sites-SephoraV2/default/dwc72fa4f1/LP/2026-gift-card/egift-cardD.png",
+      "links": [
+        {
+          "name": "Sephora.de",
+          "url": "https://www.sephora.de/carte-cadeau_DE.html?co=egiftcard",
+        },
+      ],
+    },
+    {
       "id": "ninety-9-gutschein",
       "titel": "Ninety-9 Gutschein",
       "prioritaet": 1,
