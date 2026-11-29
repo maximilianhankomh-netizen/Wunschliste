@@ -36,6 +36,20 @@ window.WUNSCHLISTE = {
   },
   "wuensche": [
     {
+      "id": "bettwaesche-2",
+      "titel": "Bettwäsche",
+      "beschreibung": "B 240 x L 220 cm\n\nB 40 x L 80 cm",
+      "prioritaet": 1,
+      "preis": 90,
+      "bild": "https://cdn.shopify.com/s/files/1/0613/3107/9307/files/DEQ22WES66362-188959_af3dc3d194fd90eb4e8457ee8504d769_mod_21.jpg?v=1759226125&width=660&height=880&crop=center",
+      "links": [
+        {
+          "name": "Westwing.de",
+          "url": "https://www.westwing.de/baumwollsatin-bettdeckenbezug-comfort-in-braun-148344.html?simple=DEQ22WES66362-188959",
+        },
+      ],
+    },
+    {
       "id": "bettwaesche",
       "titel": "Bettwäsche",
       "beschreibung": "B 240 x L 220 cm\n\nB 40 x L 80 cm",
