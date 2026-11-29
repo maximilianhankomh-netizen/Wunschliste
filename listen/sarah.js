@@ -36,6 +36,18 @@ window.WUNSCHLISTE = {
   },
   "wuensche": [
     {
+      "id": "bettwaesche",
+      "titel": "Bettwäsche",
+      "prioritaet": 1,
+      "bild": "https://cdn.shopify.com/s/files/1/0613/3107/9307/files/DEQ22WES42299-182205_48d9065470dc3518485c17d63af62b39_dtl_3.jpg?v=1773318930&width=2000&height=2667&crop=center",
+      "links": [
+        {
+          "name": "Westwing.de",
+          "url": "https://www.westwing.de/flanell-bettdeckenbezug-biba-aus-baumwolle-in-taupe-143946.html?simple=DEQ22WES42299-182205",
+        },
+      ],
+    },
+    {
       "id": "house-of-pilates-gutschein",
       "titel": "House of Pilates Gutschein",
       "beschreibung": "für Discovery Paket \nWert: 69€",
