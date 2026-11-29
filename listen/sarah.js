@@ -40,6 +40,7 @@ window.WUNSCHLISTE = {
       "titel": "House of Pilates Gutschein",
       "beschreibung": "für Discovery Paket \nWert: 69€",
       "prioritaet": 1,
+      "preis": 69,
       "bild": "https://houseofpilatesdresden.de/assets/studio-gruppe-sidebend-400-DurDAkZK.webp",
       "links": [
         {
