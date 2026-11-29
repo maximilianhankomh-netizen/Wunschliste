@@ -36,6 +36,20 @@ window.WUNSCHLISTE = {
   },
   "wuensche": [
     {
+      "id": "wimpernzange",
+      "titel": "Wimpernzange",
+      "beschreibung": "pro curl Wimpernzange tweezerman",
+      "prioritaet": 2,
+      "preis": 26,
+      "bild": "https://media.sephora.eu/content/dam/gdam/europe/digital/massivpimupload/T/TWEEZERMAN/265461/91533-media_swatch.jpg",
+      "links": [
+        {
+          "name": "Sephora.de",
+          "url": "https://www.sephora.de/p/wimpernzange-pro-master---rosegold-265461.html",
+        },
+      ],
+    },
+    {
       "id": "ghd-chronos-curve-grand-tong-lockenstab-in-grand-pink",
       "titel": "ghd chronos curve grand tong Lockenstab in Grand Pink",
       "prioritaet": 1,
