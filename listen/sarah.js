@@ -36,6 +36,19 @@ window.WUNSCHLISTE = {
   },
   "wuensche": [
     {
+      "id": "house-of-pilates-gutschein",
+      "titel": "House of Pilates Gutschein",
+      "beschreibung": "für Discovery Paket \nWert: 69€",
+      "prioritaet": 1,
+      "bild": "https://houseofpilatesdresden.de/assets/studio-gruppe-sidebend-400-DurDAkZK.webp",
+      "links": [
+        {
+          "name": "Houseofpilatesdresden.de",
+          "url": "https://houseofpilatesdresden.de/gutscheine",
+        },
+      ],
+    },
+    {
       "id": "seidenkissenbezug",
       "titel": "Seidenkissenbezug",
       "beschreibung": "Größe: König\nFarbe: Ivory",
