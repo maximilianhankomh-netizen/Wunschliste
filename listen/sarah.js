@@ -38,7 +38,9 @@ window.WUNSCHLISTE = {
     {
       "id": "bettwaesche",
       "titel": "Bettwäsche",
+      "beschreibung": "B 240 x L 220 cm\n\nB 40 x L 80 cm",
       "prioritaet": 1,
+      "preis": 82.68,
       "bild": "https://cdn.shopify.com/s/files/1/0613/3107/9307/files/DEQ22WES42299-182205_48d9065470dc3518485c17d63af62b39_dtl_3.jpg?v=1773318930&width=2000&height=2667&crop=center",
       "links": [
         {
