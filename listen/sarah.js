@@ -36,6 +36,20 @@ window.WUNSCHLISTE = {
   },
   "wuensche": [
     {
+      "id": "seidenkissenbezug",
+      "titel": "Seidenkissenbezug",
+      "beschreibung": "Größe: König",
+      "prioritaet": 1,
+      "preis": 36.76,
+      "bild": "https://www.mykitsch.eu/cdn/shop/files/4772-Sleep-satin-king-pillowcase-ivory-Hero-1280x1280px.jpg?v=1776466536&width=900",
+      "links": [
+        {
+          "name": "Mykitsch.eu",
+          "url": "https://www.mykitsch.eu/de/products/king-pillowcase-ivory",
+        },
+      ],
+    },
+    {
       "id": "wimpernzange",
       "titel": "Wimpernzange",
       "beschreibung": "pro curl Wimpernzange tweezerman",
