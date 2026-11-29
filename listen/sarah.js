@@ -27,12 +27,31 @@
 
 window.WUNSCHLISTE = {
   "einstellungen": {
-    "name": "Sarah",
     "titel": "Sarahs Wunschliste",
     "einleitung": "Schön, dass du vorbeischaust! Hier steht alles, worüber ich mich gerade freuen würde. Die Preise sind ungefähre Richtwerte. Wenn du unsicher bist, frag mich einfach.",
     "amazonWunschliste": "",
     "groessen": {},
     "fusszeile": "",
+    "name": "Sarah",
   },
-  "wuensche": [],
+  "wuensche": [
+    {
+      "id": "klassische-leopardenmuster-personalisierte-leder-alle-neue-kindle-huelle",
+      "titel": "Klassische Leopardenmuster Personalisierte Leder Alle neue Kindle Hülle",
+      "prioritaet": 1,
+      "preis": 35.62,
+      "details": {
+        "Kindle-Modell": "KPW6 - (SA568B)",
+        "Design": "Entwurf 2",
+        "Personalisierung": "Sarah",
+      },
+      "bild": "https://i.etsystatic.com/64881891/r/il/63a83e/8077494208/il_794xN.8077494208_bud2.jpg",
+      "links": [
+        {
+          "name": "Etsy",
+          "url": "https://www.etsy.com/de/listing/4513564965/klassische-leopardenmuster?ls=s&ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=leopard+kindle+case&ref=sr_gallery-1-2&pro=1&content_source=484d3e52-b444-4bb8-bfb9-2a44c9194c60%253ALTc00f8bfe012daecf2504378e7138af73dfe0fa06&organic_search_click=1&logging_key=484d3e52-b444-4bb8-bfb9-2a44c9194c60%3ALTc00f8bfe012daecf2504378e7138af73dfe0fa06&variation0=6671327324&variation1=6668687077",
+        },
+      ],
+    },
+  ],
 };
