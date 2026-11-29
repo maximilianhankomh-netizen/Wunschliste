@@ -38,7 +38,7 @@ window.WUNSCHLISTE = {
     {
       "id": "seidenkissenbezug",
       "titel": "Seidenkissenbezug",
-      "beschreibung": "Größe: König",
+      "beschreibung": "Größe: König\nFarbe: Ivory",
       "prioritaet": 1,
       "preis": 36.76,
       "bild": "https://www.mykitsch.eu/cdn/shop/files/4772-Sleep-satin-king-pillowcase-ivory-Hero-1280x1280px.jpg?v=1776466536&width=900",
