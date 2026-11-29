@@ -38,7 +38,7 @@ window.WUNSCHLISTE = {
     {
       "id": "ghd-chronos-curve-grand-tong-lockenstab-in-grand-pink",
       "titel": "ghd chronos curve grand tong Lockenstab in Grand Pink",
-      "prioritaet": 2,
+      "prioritaet": 1,
       "preis": 211.65,
       "bild": "https://www.hagel-shop.de/cdn/shop/files/12143506_2_swatch.jpg?v=1787837392&width=1946",
       "links": [
