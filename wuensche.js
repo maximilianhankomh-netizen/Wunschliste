@@ -64,6 +64,14 @@ window.WUNSCHLISTE = {
   },
   "wuensche": [
     {
+      "id": "suppenschale",
+      "titel": "Suppenschale",
+      "kategorie": "Home",
+      "prioritaet": 1,
+      "preis": 29.9,
+      "bild": "https://www.motelamiio.com/cdn/shop/files/motel-a-miio-melides-deepseablue-suppenschale-k15178.jpg?v=1694002010&width=1600",
+    },
+    {
       "id": "biqu-panda-claw-extruder-zahnradsatz-fuer-bambu-x1-p1-a1-serie",
       "titel": "BIQU Panda Claw Extruder-Zahnradsatz für Bambu X1/P1/A1 Serie",
       "beschreibung": "ein hochwertiges Extruder-Zahnrad-Upgrade, das speziell für Bambu Lab-Drucker entwickelt wurde",
