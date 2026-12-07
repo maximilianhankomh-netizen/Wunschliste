@@ -70,6 +70,13 @@ window.WUNSCHLISTE = {
       "prioritaet": 1,
       "preis": 29.9,
       "bild": "https://www.motelamiio.com/cdn/shop/files/motel-a-miio-melides-deepseablue-suppenschale-k15178.jpg?v=1694002010&width=1600",
+      "links": [
+        {
+          "name": "Motel a miio",
+          "url": "https://www.motelamiio.com/collections/suppenschalen/products/melides-suppenschale-deepseablue",
+        },
+      ],
+      "hinweis": "Für rabatt melden!",
     },
     {
       "id": "biqu-panda-claw-extruder-zahnradsatz-fuer-bambu-x1-p1-a1-serie",
